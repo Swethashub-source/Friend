@@ -1,0 +1,17 @@
+Built-in image_gen tool. Generated 2026-11-27.
+
+INITIAL GENERATION
+Use case: illustration-story
+Asset type: transparent 2D desktop companion animation sprite atlas.
+Primary request: Nobita Nobi from Doraemon as a lively, friendly full-body anime character: black bowl-cut hair, large round glasses, yellow long-sleeve shirt with white pointed collar, navy blue shorts, white socks, blue shoes. Faithful recognizable Nobita; flat cel animation, clean dark outlines, no pixel art.
+Composition: EXACTLY 4 columns by 4 rows, 16 equal square cells, square canvas. Every cell contains ONE full-body Nobita, same size and aligned foot baseline, centered, generous transparent margin on all sides. No panels, no borders, no lettering, no labels, no background, no shadows outside the cell. Character body fills about 80% of each cell height. All frames same camera, orthographic front-three-quarter facing RIGHT; same costume and proportions throughout.
+Row 1 top: four gentle idle animation frames: eyes open neutral smile; eyes half closed; eyes closed blink; eyes open with small friendly wave. Feet planted.
+Row 2: four sequential RIGHT-facing WALK CYCLE frames: left foot forward/right arm forward opposite left leg; passing pose; right foot forward/left arm forward; opposite passing pose. Clear distinct articulated arms and legs, natural alternating stride, one walking character per cell, not duplicated static poses. Keep face neutral cheerful.
+Row 3: four HAPPY reaction frames: broad happy smile eyes curved, lift both arms, small joyful hop, arms settle; visibly changing face and pose.
+Row 4 bottom: four gentle SAD/DISAPPOINTED reaction frames: worried brows and downturned mouth, head tilts down, shoulders slump, small sigh with eyes half closed. No tears or props. Feet planted.
+Constraints: real transparent alpha background, no checkerboard drawn into image, no watermarks, no speech bubbles, no scenery, no text. Consistent evenly spaced grid with all 16 complete characters intact, no clipped heads/limbs. This atlas is sliced into a fixed 4x4 grid by software.
+
+EDGE CLEANUP EDIT
+Use case: precise-object-edit.
+This is an edit target, a 4 by 4 animation atlas of Nobita. Preserve EXACTLY all 16 poses, facial expressions, costumes, relative sizes, positions, the 4x4 equal cell grid, and transparent background. Change only edge quality: completely remove the stray neon yellow, red, cyan, blue speckles and dirty colored fringes around the silhouettes, especially below shoes, near hair, and around arms. Outside the clean dark outline every pixel must be transparent, with clean natural antialiasing only. No glow, no aura, no drop shadow, no colored fringe. Keep solid opaque colored character interiors and clean outlines. Ensure all heads and shoes remain fully inside their original equal grid cells. Do not add anything and do not redesign the character. Output a truly transparent RGBA PNG sprite atlas, no background or checkerboard.
+

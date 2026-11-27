@@ -1,0 +1,2 @@
+# Packaging tools only; end users receive the built application folder.
+PyInstaller==6.22.3

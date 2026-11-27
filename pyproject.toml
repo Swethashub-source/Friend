@@ -1,0 +1,29 @@
+[project]
+name = "friend-companion"
+version = "0.1.0"
+description = "Windows activity companion with private accounts in one shared database"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "PySide6>=6.8,<7",
+    "supabase>=2.15,<3",
+    "python-dotenv>=1.0,<2",
+    "tzdata>=2024.1",
+    "Pillow>=10,<13",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "pytest-qt>=4.4,<5", "ruff>=0.11,<1", "pglast>=7,<8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+qt_api = "pyside6"
+pythonpath = ["."]
+addopts = "--basetemp=artifacts/pytest-tmp"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = [".python", ".venv", ".uv-cache", ".uv-cache2", "artifacts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]

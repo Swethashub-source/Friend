@@ -1,0 +1,55 @@
+# Local configuration and credentials (commit only the blank example).
+.env
+.env.*
+!.env.example
+/.aws/
+*.pem
+*.key
+
+# Python environments, downloaded runtimes and tool caches.
+.venv/
+venv/
+.python/
+.uv-cache*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+
+# Builds, screenshots, test output and old malformed temporary paths.
+/build/
+/dist/
+/artifacts/
+/UsersswethAppDataLocalTempfriend-pytest*/
+*.log
+*.tmp
+*.sqlite
+*.sqlite3
+*.db
+
+# Personal editor/OS state; keep the portable VS Code launch configuration.
+/.vscode/*
+!/.vscode/launch.json
+!/.vscode/extensions.json
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~
+*.swp
+
+# Only the bundled default artwork belongs in source control, not personal imports.
+/assets/characters/*
+!/assets/characters/characters.qrc
+!/assets/characters/nobita/
+/assets/characters/nobita/*
+!/assets/characters/nobita/sprites-clean.png
+!/assets/characters/nobita/README.md
+!/assets/characters/nobita/generation-prompts.txt
+# Keep companion/character/resources_rc.py: it embeds the artwork for a fresh clone.

@@ -1,0 +1,5 @@
+<RCC>
+  <qresource prefix="/characters">
+    <file alias="nobita.png">nobita/sprites-clean.png</file>
+  </qresource>
+</RCC>
