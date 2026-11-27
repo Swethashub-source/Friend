@@ -1,4 +1,6 @@
-# Friend ? desktop activity companion
+# Friend
+
+Friend is a little companion that helps you stay organized, focused, and consistent!
 
 Friend uses **one shared Supabase PostgreSQL database for all users**. Each user registers an
 account, signs in on one Windows installation, and chooses whether to track activity. Every
